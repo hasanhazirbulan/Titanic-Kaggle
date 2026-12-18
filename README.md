@@ -2,6 +2,17 @@
 
 This project is an **Exploratory Data Analysis (EDA)** on the classic **Titanic Dataset**. The goal is to understand the data and explore patterns that may explain survival outcomes.
 
+## Project retrospective
+
+**Problem.** Mixed demographic and ticket fields obscure survival patterns.
+
+**Engineering decision & trade-off.** Explore missingness and group-level relationships before prediction.
+
+**What changed / evidence.** README documents higher survival among women and first-class passengers. Descriptive, not causal or a prediction score.
+
+**What I would do differently today.** Quantify group sizes and missingness; fit preprocessing inside stratified training folds.
+
+
 ## 📂 Dataset
 
 The Titanic dataset contains information about the passengers aboard the Titanic, including:
